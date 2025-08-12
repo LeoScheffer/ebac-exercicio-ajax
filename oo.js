@@ -16,7 +16,7 @@ class Cachorro extends Animal {
         return `${this.nome} diz: Au au!`;
     }
 }
-
+//a
 class Gato extends Animal {
     falar() {
         return `${this.nome} diz: Miau!`;
